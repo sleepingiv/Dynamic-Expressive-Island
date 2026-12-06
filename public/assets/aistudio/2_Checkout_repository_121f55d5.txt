@@ -1,0 +1,73 @@
+﻿2026-12-06T11:25:14.1938390Z ##[group]Run actions/checkout@v4
+2026-12-06T11:25:14.1939864Z with:
+2026-12-06T11:25:14.1940836Z   repository: sleepingiv/Dynamic-Expressive-Island
+2026-12-06T11:25:14.1949916Z   token: ***
+2026-12-06T11:25:14.1950749Z   ssh-strict: true
+2026-12-06T11:25:14.1951558Z   ssh-user: git
+2026-12-06T11:25:14.1952402Z   persist-credentials: true
+2026-12-06T11:25:14.1953330Z   clean: true
+2026-12-06T11:25:14.1954171Z   sparse-checkout-cone-mode: true
+2026-12-06T11:25:14.1955174Z   fetch-depth: 1
+2026-12-06T11:25:14.1956032Z   fetch-tags: false
+2026-12-06T11:25:14.1956877Z   show-progress: true
+2026-12-06T11:25:14.1957869Z   lfs: false
+2026-12-06T11:25:14.1958651Z   submodules: false
+2026-12-06T11:25:14.1959506Z   set-safe-directory: true
+2026-12-06T11:25:14.1960493Z   allow-unsafe-pr-checkout: false
+2026-12-06T11:25:14.1961875Z ##[endgroup]
+2026-12-06T11:25:14.5119932Z Syncing repository: sleepingiv/Dynamic-Expressive-Island
+2026-12-06T11:25:14.5122063Z ##[group]Getting Git version info
+2026-12-06T11:25:14.5122905Z Working directory is '/home/runner/work/Dynamic-Expressive-Island/Dynamic-Expressive-Island'
+2026-12-06T11:25:14.5124239Z [command]/usr/bin/git version
+2026-12-06T11:25:14.5124781Z git version 2.56.1
+2026-12-06T11:25:14.5158714Z ##[endgroup]
+2026-12-06T11:25:14.5179150Z Temporarily overriding HOME='/home/runner/work/_temp/abff15a6-38f2-4145-a900-a3cdbc36b21a' before making global git config changes
+2026-12-06T11:25:14.5181584Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-06T11:25:14.5199286Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Dynamic-Expressive-Island/Dynamic-Expressive-Island
+2026-12-06T11:25:14.5301617Z Deleting the contents of '/home/runner/work/Dynamic-Expressive-Island/Dynamic-Expressive-Island'
+2026-12-06T11:25:14.5313599Z ##[group]Initializing the repository
+2026-12-06T11:25:14.5317049Z [command]/usr/bin/git init /home/runner/work/Dynamic-Expressive-Island/Dynamic-Expressive-Island
+2026-12-06T11:25:14.5469961Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-06T11:25:14.5471775Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-06T11:25:14.5472987Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-06T11:25:14.5473911Z hint: call:
+2026-12-06T11:25:14.5474622Z hint:
+2026-12-06T11:25:14.5475329Z hint: 	git config --global init.defaultBranch <name>
+2026-12-06T11:25:14.5476494Z hint:
+2026-12-06T11:25:14.5477924Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-06T11:25:14.5479427Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-06T11:25:14.5480756Z hint:
+2026-12-06T11:25:14.5482209Z hint: 	git branch -m <name>
+2026-12-06T11:25:14.5483075Z hint:
+2026-12-06T11:25:14.5484091Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-06T11:25:14.5500928Z Initialized empty Git repository in /home/runner/work/Dynamic-Expressive-Island/Dynamic-Expressive-Island/.git/
+2026-12-06T11:25:14.5541215Z [command]/usr/bin/git remote add origin https://github.com/sleepingiv/Dynamic-Expressive-Island
+2026-12-06T11:25:14.5665844Z ##[endgroup]
+2026-12-06T11:25:14.5667993Z ##[group]Disabling automatic garbage collection
+2026-12-06T11:25:14.5669523Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-06T11:25:14.5710479Z ##[endgroup]
+2026-12-06T11:25:14.5712281Z ##[group]Setting up auth
+2026-12-06T11:25:14.5719719Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-06T11:25:14.5788954Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-06T11:25:14.6407394Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-06T11:25:14.6447386Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-06T11:25:14.6778970Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-06T11:25:14.6823298Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-06T11:25:14.7129615Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-06T11:25:14.7175323Z ##[endgroup]
+2026-12-06T11:25:14.7176325Z ##[group]Fetching the repository
+2026-12-06T11:25:14.7185783Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +1d5683dff3cd239aaafce706fc7c1eee5c2275de:refs/remotes/origin/main
+2026-12-06T11:25:15.0280733Z From https://github.com/sleepingiv/Dynamic-Expressive-Island
+2026-12-06T11:25:15.0283331Z  * [new ref]         1d5683dff3cd239aaafce706fc7c1eee5c2275de -> origin/main
+2026-12-06T11:25:15.0287011Z ##[endgroup]
+2026-12-06T11:25:15.0288024Z ##[group]Determining the checkout info
+2026-12-06T11:25:15.0290379Z ##[endgroup]
+2026-12-06T11:25:15.0296528Z [command]/usr/bin/git sparse-checkout disable
+2026-12-06T11:25:15.0363552Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-06T11:25:15.0401392Z ##[group]Checking out the ref
+2026-12-06T11:25:15.0406388Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-06T11:25:15.0603289Z Switched to a new branch 'main'
+2026-12-06T11:25:15.0609940Z branch 'main' set up to track 'origin/main'.
+2026-12-06T11:25:15.0617159Z ##[endgroup]
+2026-12-06T11:25:15.0675439Z [command]/usr/bin/git log -1 --format=%H
+2026-12-06T11:25:15.0706247Z 1d5683dff3cd239aaafce706fc7c1eee5c2275de
