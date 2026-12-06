@@ -1,0 +1,6 @@
+{
+  "name": "Expressive Dynamic Island",
+  "description": "Privacy-first Dynamic Island overlay and companion studio for MIUI 14 and Android 13 with hybrid Accessibility overlay, live cards, gestures, alerts, and cutout calibration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

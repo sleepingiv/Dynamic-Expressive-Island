@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Expressive Dynamic Island</string>
+    <string name="accessibility_service_label">Expressive Dynamic Island Overlay</string>
+    <string name="accessibility_service_description">Renders the adaptive frosted Dynamic Island capsule above your status bar, checks only the active app package to auto-hide in fullscreen or excluded apps, and executes your configured gestures. Never reads screen content or passwords; all processing stays locally on your device.</string>
+    <string name="notification_listener_label">Expressive Dynamic Island Live Sync</string>
+    <string name="qs_tile_label">Dynamic Island</string>
+    <string name="channel_overlay_service_name">Island Overlay Service</string>
+    <string name="channel_overlay_service_desc">Keeps the fallback Dynamic Island overlay active above your apps.</string>
+    <string name="channel_test_notifications_name">Island Preview Notifications</string>
+    <string name="channel_test_notifications_desc">Test notifications triggered from the Expressive Dynamic Island studio.</string>
+</resources>
